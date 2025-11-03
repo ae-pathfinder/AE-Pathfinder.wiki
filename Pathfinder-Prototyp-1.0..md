@@ -9,9 +9,8 @@ Funktionen:
 * MatchScore: Sonderfunktion, Daten der Nachwuchskraft werden mit Stellenausschreibungsinhalten verglichen daraus soll der Matchscore Kalkuliert werden
 Besonderheit: Entscheidungshilfe und Stärkt die Sichtbarkeit der Stellen
 * Bewerbungsstatus: Bewerbungsverfolgung 
-* Eigene Datenpflege (Persönliche Daten, Interessen und Erfahrungen, Dokumente)
-* Dokumente hochladen
-
+* Eigene Datenpflege (Persönliche Daten, Interessen und Erfahrungen, Dokumente): Pflichtfelder wichtig fürs MatchScore
+* Dokumente hochladen: NWK kann Dokumente hochladen und bei der Bewerbung auswählen welche abgeschickt werden
 # Planung für Zukünftige Prototypen: 
 
 Ausbau von Fachbereich und Admin
