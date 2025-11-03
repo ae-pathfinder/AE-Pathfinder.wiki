@@ -1,4 +1,4 @@
-1. Ziel: Pathfinder 1.0 Prototyp soll vorerst nur die Grundlegenden Funktionen für die Nachwuchskräfte zu darstellen. 
+Nr.1 Ziel für Modul: Pathfinder 1.0 Prototyp soll vorerst nur die Grundlegenden Funktionen für die Nachwuchskräfte zu darstellen. 
 
 Funktionen:
 * Stellenportal
