@@ -1,7 +1,7 @@
 # 24.10.2025
 * Kickoff
 * Zuteilung Aufgaben 
-* Erstellung aller wichtigen Dokumente
+* Erstellung aller wichtigen Dokumente im Onedrive
 ***
 # 29.10.2025
 * EPK Diagramm
