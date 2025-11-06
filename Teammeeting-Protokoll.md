@@ -34,6 +34,7 @@ Dauer: 2h
 
 ***
 # 06.11.2025
+* Aus Verantstaltung: Dozent will irgendwas mit ? KI ? 
 * Diagramme Durchsprechen
 * Anpassungen für Prototypen 
 ToDO:
