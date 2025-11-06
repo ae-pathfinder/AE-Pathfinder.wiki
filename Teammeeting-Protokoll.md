@@ -46,6 +46,7 @@ ToDO:
 -Dokumentation 
 * EPK  User Workflow , Soll zustand @Svetlana https://github.com/xGnouHQ/AE-Pathfinder/issues/1
 * Ausrollen PF in Testsystem
+* Backend und Frontend Kommunikation @Huong @Daniel
 * Diagramme -> Einfach
 a) EPK  User Workflow , Soll zustand Grob Diagramm @Svetlana https://github.com/xGnouHQ/AE-Pathfinder/issues/1
 b) Ist Zustand Grob Diagramm nach Schema https://github.com/xGnouHQ/AE-Pathfinder/issues/1 "ganz unten" @Angela
