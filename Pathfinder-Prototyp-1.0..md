@@ -11,6 +11,13 @@ Besonderheit: Entscheidungshilfe und Stärkt die Sichtbarkeit der Stellen
 * Bewerbungsstatus: Bewerbungsverfolgung 
 * Eigene Datenpflege (Persönliche Daten, Interessen und Erfahrungen, Dokumente): Pflichtfelder wichtig fürs MatchScore
 * Dokumente hochladen: NWK kann Dokumente hochladen und bei der Bewerbung auswählen welche abgeschickt werden
+
+
+Technischer Hintergrund:
+* Applikation wird zunächst über ein Testsystem ausrollt 46.224.27.251
+* Nicht an produktiven LHM Systemen angebunden
+* Dummy Daten 
+
 # Planung für Zukünftige Prototypen: 
 
 Ausbau von Fachbereich und Admin
@@ -22,3 +29,6 @@ Admin:
 Fachbereich
 * Stellenausschreibung verfassen
 * Bewerbungeneinsehen "Screening" 
+
+Nicht Ziel: 
+KI Komponente -> Eventuell später
