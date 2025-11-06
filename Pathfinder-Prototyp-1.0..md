@@ -1,6 +1,8 @@
 # Nr.1 Ziel für Modul
 Pathfinder 1.0 Prototyp soll vorerst nur die Grundlegenden Funktionen für die Nachwuchskräfte demonstrieren. Ausschließlich werden eigne Testdaten erstellt. 
 
+* Zielgruppe: IT Ausbildungsrichtungen
+
 Funktionen:
 * Stellenportal: Listet alle Stellenauschreibungen aus
 * Stellenausschreibungen: Man kann sich bewerben, Datenabfrage und Stellen merken.
