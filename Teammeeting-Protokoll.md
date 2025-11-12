@@ -62,7 +62,9 @@ Dauer 3 Stunden
 Protokoll: Angela
 
 ToDo
-* Tai: Pipeline, Doku Tech Abbildung
+* Tai: 
+> * Pipeline 
+> * Doku Tech Abbildung
 * Huong => Frontend Backend Anbindung, Bugs lösen
 * Daniel => Backend > Login
 * Mercia
@@ -79,3 +81,36 @@ Fr. 19.11.2025 Nächstes Meeting ca. 19 Uhr
 Fr, 28.10.2025 ⇒ Online 13 Uhr Doku Absprache 
 Fr. 19.12.2025 ⇒ Zwischenpräsentation: - Demo - Präsentation
 Dauer 2h
+
+***
+# 19.11.2025
+
+Aktuelles
+* Tai:
+> 
+* Daniel:
+> 
+* Mercia
+> 
+* Huong
+> 
+* Angela:
+>
+* Svetlana:
+>
+
+ToDo
+* Tai:
+> 
+* Daniel:
+> 
+* Mercia
+> 
+* Huong
+> 
+* Angela:
+>
+* Svetlana:
+>
+
+Nächstes Meeting 
