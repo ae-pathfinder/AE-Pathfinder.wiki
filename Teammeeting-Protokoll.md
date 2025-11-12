@@ -58,4 +58,18 @@ Nur wenn Zeitkapazitäten da  Ist Zustand Matching 3.0
 Dauer 3 Stunden 
 ***
 # 12.11.2025
-* 
+
+ToDo
+@Tai 
+- Pipeline
+- Doku Tech Abbildung 
+@Huong => Frontend Backend Anbindung, Bugs lösen
+@Daniel => Backend > Login
+@Mercia 
+- IntelliJ Community Installieren, Remote Repo Clonen => pathfinder-backend-src> data.sql
+- MAtching 3.0 Diagramm (nicht dringend)
+@Angela Ist-Diagramm Vertikal Anpassen 
+@Svetlana @Angela GROB GROB GROb Ist Soll Diagramm
+@Svetlana,@Daniel,@Mercia,@Angela => Putty Installieren und Testsystem Configurieren  
+
+laufend: @all => Dokumentation fertigstellen
