@@ -62,7 +62,7 @@ Dauer 3 Stunden
 Protokoll: 
 1. Eine Komponente von Pathfinder gegen Ende mit ChatGPT gegenprüfen lassen
 2. Demo von Daniel und Huong: 
-    Frontend
+    ## Frontend
 * Login-Page noch nicht am Backend angebunden 
 * Matching-Algorithmus im Dashboard noch nicht angebunden
 * Stellenportal an Backend angebunden
@@ -86,7 +86,7 @@ Protokoll:
 *  Logout-Button führt nicht zum Login zurück
 *  Tags im Frontend noch nicht eingebaut?
 *  Bewerbung gelöscht -> Text der Stellenausschreibung nicht mehr angezeigt -> im Frontend anpassen?
-Backend
+## Backend
 * für Bewerbung wird noch ein Posting-Controller benötigt 
 * ID's der Bewerbungen sind fix
 * bei Testdaten mussten ID's selbst gesetzt werden, 
