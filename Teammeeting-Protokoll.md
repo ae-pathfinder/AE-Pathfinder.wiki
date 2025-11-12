@@ -61,13 +61,13 @@ Dauer 3 Stunden
 
 ToDo
 **Tai **
-- Pipeline
-- Doku Tech Abbildung 
+* Pipeline
+*  Doku Tech Abbildung 
 **Huong **=> Frontend Backend Anbindung, Bugs lösen
 **Daniel **=> Backend > Login
 **Mercia **
-- IntelliJ Community Installieren, Remote Repo Clonen => pathfinder-backend-src> data.sql
-- MAtching 3.0 Diagramm (nicht dringend)
+* IntelliJ Community Installieren, Remote Repo Clonen => pathfinder-backend-src> data.sql
+* MAtching 3.0 Diagramm (nicht dringend)
 **Angela** Ist-Diagramm Vertikal Anpassen 
 **Svetlana & Angela** GROB GROB GROb Ist Soll Diagramm
 **Svetlana,Daniel,Mercia,Angela** => Putty Installieren und Testsystem Configurieren  
