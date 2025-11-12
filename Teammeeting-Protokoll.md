@@ -63,29 +63,29 @@ Protokoll:
 1. Eine Komponente von Pathfinder gegen Ende mit ChatGPT gegenprüfen lassen
 2. Demo von Daniel und Huong: 
     Frontend
-*○ Login-Page noch nicht am Backend angebunden 
-*○ Matching-Algorithmus im Dashboard noch nicht angebunden
-*○ Stellenportal an Backend angebunden
-*○ Bewerbungsstatus angebunden
-*○ Bug: Mehrfachbewerbung möglich
-*○ alle Daten von den Testdaten konnten gezogen werden
-*○ geschlossene Stellen sollten eigentlich nicht angezeigt werden (Filter einbauen oder Suchen?)
-*○ Funktion, die Ansprechpartner für Stellen herausziehen soll, noch nicht funktionsfähig
-*○ Servicebereichsleiter und Referatsangabe bei Stellenausschreibungen fehlen noch, 
- Merken kann bei Stellen noch nicht entfernt werden
- Bewerbungen erscheinen bereits auf der Bewerbungsseite
- Funktion für Löschen der Bewerbung noch einzubauen (im Backend verfügbar)
- bei Mein Konto werden auch erfolgreich Daten gezogen
- vergangene Praktika werden über persönliche Daten eingepflegt (funktionsfähig)
- Interessen noch nicht ans Backend angebunden (aktuelle Benennung: Bevorzugte Abteilungen, Programmierkenntnisse)
- Dialog funktioniert noch nicht 
- gemerkte Stellen erscheinen in Meine Liste und können gelöscht werden
- Nachricht kann in einer Bewerbung erfolgreich verschickt werden
- in Applikation selbst noch eine Notification-Box bauen?
- neuer Service musste für Bewerbung geschrieben werden
- Logout-Button führt nicht zum Login zurück
- Tags im Frontend noch nicht eingebaut?
- Bewerbung gelöscht -> Text der Stellenausschreibung nicht mehr angezeigt -> im Frontend anpassen?
+* Login-Page noch nicht am Backend angebunden 
+* Matching-Algorithmus im Dashboard noch nicht angebunden
+* Stellenportal an Backend angebunden
+* Bewerbungsstatus angebunden
+* Bug: Mehrfachbewerbung möglich
+* alle Daten von den Testdaten konnten gezogen werden
+* geschlossene Stellen sollten eigentlich nicht angezeigt werden (Filter einbauen oder Suchen?)
+* Funktion, die Ansprechpartner für Stellen herausziehen soll, noch nicht funktionsfähig
+* Servicebereichsleiter und Referatsangabe bei Stellenausschreibungen fehlen noch, 
+* Merken kann bei Stellen noch nicht entfernt werden
+*  Bewerbungen erscheinen bereits auf der Bewerbungsseite
+*  Funktion für Löschen der Bewerbung noch einzubauen (im Backend verfügbar)
+*  bei Mein Konto werden auch erfolgreich Daten gezogen
+*  vergangene Praktika werden über persönliche Daten eingepflegt (funktionsfähig)
+*  Interessen noch nicht ans Backend angebunden (aktuelle Benennung: Bevorzugte Abteilungen, Programmierkenntnisse)
+*  Dialog funktioniert noch nicht 
+*  gemerkte Stellen erscheinen in Meine Liste und können gelöscht werden
+*  Nachricht kann in einer Bewerbung erfolgreich verschickt werden
+*  in Applikation selbst noch eine Notification-Box bauen?
+*  neuer Service musste für Bewerbung geschrieben werden
+*  Logout-Button führt nicht zum Login zurück
+*  Tags im Frontend noch nicht eingebaut?
+*  Bewerbung gelöscht -> Text der Stellenausschreibung nicht mehr angezeigt -> im Frontend anpassen?
 Backend
 * für Bewerbung wird noch ein Posting-Controller benötigt 
 * ID's der Bewerbungen sind fix
