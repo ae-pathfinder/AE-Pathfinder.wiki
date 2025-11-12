@@ -62,7 +62,7 @@ Dauer 3 Stunden
 ToDo
 **Tai **
 * Pipeline
-*  Doku Tech Abbildung 
+* Doku Tech Abbildung 
 **Huong **=> Frontend Backend Anbindung, Bugs lösen
 **Daniel **=> Backend > Login
 **Mercia **
@@ -70,18 +70,11 @@ ToDo
 * MAtching 3.0 Diagramm (nicht dringend)
 **Angela** Ist-Diagramm Vertikal Anpassen 
 **Svetlana & Angela** GROB GROB GROb Ist Soll Diagramm
-**Svetlana,Daniel,Mercia,Angela** => Putty Installieren und Testsystem Configurieren  
+**Svetlana,Daniel,Mercia,Angela** => Putty Installieren und Testsystem Konfigurieren  
 
 laufend: **All **=> Dokumentation fertigstellen
 
-Fr. 19.12.2025 => Zwischenpräsentation: 
-- Demo
-- Präsentation
-
-------------
-Fr.19.11.2025 Nächstes Meeting
-
-------------
-
-Fr, 28.10.2025 =>  Online 13 Uhr Doku Absprache
-
+Upcomming
+Fr. 19.11.2025 Nächstes Meeting ca. 19 Uhr
+Fr, 28.10.2025 ⇒ Online 13 Uhr Doku Absprache 
+Fr. 19.12.2025 ⇒ Zwischenpräsentation: - Demo - Präsentation
