@@ -59,18 +59,18 @@ Dauer 3 Stunden
 ***
 # 12.11.2025
 
+Protokoll: Angela
+
 ToDo
-Tai
-* Pipeline
-* Doku Tech Abbildung
-Huong => Frontend Backend Anbindung, Bugs lösen
-Daniel => Backend > Login
-Mercia
-* IntelliJ Community Installieren, Remote Repo Clonen => pathfinder-backend-src> data.sql
-* MAtching 3.0 Diagramm (nicht dringend)
-Angela Ist-Diagramm Vertikal Anpassen 
-Svetlana & Angela GROB GROB GROb Ist Soll Diagramm
-Svetlana,Daniel,Mercia,Angela => Putty Installieren und Testsystem Konfigurieren  
+* Tai: Pipeline, Doku Tech Abbildung
+* Huong => Frontend Backend Anbindung, Bugs lösen
+* Daniel => Backend > Login
+* Mercia
+** IntelliJ Community Installieren, Remote Repo Clonen => pathfinder-backend-src> data.sql
+** MAtching 3.0 Diagramm (nicht dringend)
+* Angela Ist-Diagramm Vertikal Anpassen 
+* Svetlana & Angela GROB GROB GROb Ist Soll Diagramm
+* Svetlana,Daniel,Mercia,Angela => Putty Installieren und Testsystem Konfigurieren  
 
 laufend: **All **=> Dokumentation fertigstellen
 
@@ -78,3 +78,4 @@ Upcomming
 Fr. 19.11.2025 Nächstes Meeting ca. 19 Uhr
 Fr, 28.10.2025 ⇒ Online 13 Uhr Doku Absprache 
 Fr. 19.12.2025 ⇒ Zwischenpräsentation: - Demo - Präsentation
+Dauer 2h
