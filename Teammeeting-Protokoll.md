@@ -59,7 +59,46 @@ Dauer 3 Stunden
 ***
 # 12.11.2025
 
-Protokoll: Angela
+Protokoll: 
+1. Eine Komponente von Pathfinder gegen Ende mit ChatGPT gegenprüfen lassen
+2. Demo von Daniel und Huong: 
+    Frontend
+*○ Login-Page noch nicht am Backend angebunden 
+*○ Matching-Algorithmus im Dashboard noch nicht angebunden
+*○ Stellenportal an Backend angebunden
+*○ Bewerbungsstatus angebunden
+*○ Bug: Mehrfachbewerbung möglich
+*○ alle Daten von den Testdaten konnten gezogen werden
+*○ geschlossene Stellen sollten eigentlich nicht angezeigt werden (Filter einbauen oder Suchen?)
+*○ Funktion, die Ansprechpartner für Stellen herausziehen soll, noch nicht funktionsfähig
+*○ Servicebereichsleiter und Referatsangabe bei Stellenausschreibungen fehlen noch, 
+ Merken kann bei Stellen noch nicht entfernt werden
+ Bewerbungen erscheinen bereits auf der Bewerbungsseite
+ Funktion für Löschen der Bewerbung noch einzubauen (im Backend verfügbar)
+ bei Mein Konto werden auch erfolgreich Daten gezogen
+ vergangene Praktika werden über persönliche Daten eingepflegt (funktionsfähig)
+ Interessen noch nicht ans Backend angebunden (aktuelle Benennung: Bevorzugte Abteilungen, Programmierkenntnisse)
+ Dialog funktioniert noch nicht 
+ gemerkte Stellen erscheinen in Meine Liste und können gelöscht werden
+ Nachricht kann in einer Bewerbung erfolgreich verschickt werden
+ in Applikation selbst noch eine Notification-Box bauen?
+ neuer Service musste für Bewerbung geschrieben werden
+ Logout-Button führt nicht zum Login zurück
+ Tags im Frontend noch nicht eingebaut?
+ Bewerbung gelöscht -> Text der Stellenausschreibung nicht mehr angezeigt -> im Frontend anpassen?
+Backend
+* für Bewerbung wird noch ein Posting-Controller benötigt 
+* ID's der Bewerbungen sind fix
+* bei Testdaten mussten ID's selbst gesetzt werden, 
+* Matching überarbeitet: Matching-Logik -> je mehr gleiche Tags, desto höher Matching-Score#
+* Testdemonstration von Tags (mit Angabe von nwkid und stelleid) funktioniert im Backend
+* ERM-Modell nach Anforderungen im Frontend erweitert
+3. Mehr Interessen und Tags noch benötigt -> Für Testdaten wird Unterstützung benötigt @Mercia
+4.  Soll-Grobdiagramm als EPK und vereinfachtes BPMN und in verschiedenen anderen Versionen erstellt @Svetlana
+5.  EPK zu Matching 3.0 noch nicht erstellt
+6.  Technisches Diagramm Testsystem erstellt, API noch einbauen? @Tai
+7.  Pipeline bauen und Mockup-Tests @Tai
+8.  Über Anleitung von Tai probieren, auf die Testumgebung zu kommen
 
 ToDo
 * Tai: 
