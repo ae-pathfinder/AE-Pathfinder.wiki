@@ -165,7 +165,7 @@ Komponente für Tests
 >
 * Svetlana:
 > sehr grob Soll Diagramm, Einleitung
-> Soll Diagramm anpassen nach [Huongs Korrektur](https://bcwgruppe-my.sharepoint.com/:u:/r/personal/713721_fom-net_de/Documents/IT%20Projekt/AE_Pathfinder_2025/Abbildungen/PAF_EPK_SOLL/Korrektur/HVKorrektur_PAF_EPK_Bewerbungsprozess_v.2.0.drawio?csf=1&web=1&e=G3QhLB)?csf=1&web=1&e=G3QhLB
+> Soll Diagramm anpassen nach [Huongs Korrektur](https://bcwgruppe-my.sharepoint.com/:u:/r/personal/713721_fom-net_de/Documents/IT%20Projekt/AE_Pathfinder_2025/Abbildungen/PAF_EPK_SOLL/Korrektur/HVKorrektur_PAF_EPK_Bewerbungsprozess_v.2.0.drawio?csf=1&web=1&e=6z0Dle)?csf=1&web=1&e=6z0Dle)
 
 
 Nächstes Meeting 
