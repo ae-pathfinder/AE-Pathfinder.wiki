@@ -128,14 +128,13 @@ Aktuelles
 * Tai:
 > * Aufbau einfacher CI/CD Pipeline
 > * Doku bzgl. Testing und Hosting / Deployment geschrieben
-> 
 * Daniel:
-> 
+> NachwuchskraftAnhänge Post angepasst -> Muss aber noch überprüft werden
+> Login 
 * Mercia
 > *  IntelliJ Community ist installiert, Remote Repo ausgecheckt => pathfinder-backend-src> data.sql
 > * Testdaten wurden erstellt => aber neue Anforderungen dazu aufgetreten. Testdaten werden nochmal angepasst. Klärung mit Daniel. 
 > * MAtching 3.0 Diagramm liegt auf dem Shared Memory
-
 * Huong 
 > * Korrektur Soll Diagramm 
 > * Frontend und Backendkommunikation
@@ -160,11 +159,13 @@ Komponente für Tests
 * Mercia
 >  
 * Huong
-> 
+> Login Anbindung und Anpassungen bzgl ID
+> Dokumente
 * Angela:
 >
 * Svetlana:
 > sehr grob Soll Diagramm, Einleitung
+> Soll Diagramm anpassen nach [Huongs Korrektur](https://bcwgruppe-my.sharepoint.com/:u:/r/personal/713721_fom-net_de/Documents/IT%20Projekt/AE_Pathfinder_2025/Abbildungen/PAF_EPK_SOLL/Korrektur/HVKorrektur_PAF_EPK_Bewerbungsprozess_v.2.0.drawio?csf=1&web=1&e=G3QhLB)?csf=1&web=1&e=G3QhLB
 
 
 Nächstes Meeting 
