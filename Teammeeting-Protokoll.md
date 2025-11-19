@@ -155,9 +155,10 @@ ToDo
 Komponente für Tests
 > * Pipeline Erweitern ? Backend Build pathfinder-backend/src/main/resources/data.sql
 * Daniel:
-> 
+> Testdaten Bug
+> DokumentAnhang 
 * Mercia
->  
+>  Testdaten erstmal piano weil System noch nicht steht
 * Huong
 > Login Anbindung und Anpassungen bzgl ID
 > Dokumente
