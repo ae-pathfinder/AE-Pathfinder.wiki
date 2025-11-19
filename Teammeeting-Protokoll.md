@@ -152,7 +152,7 @@ ToDo
 * Tai:
 > * Doku-Anpassung -> Test: Ergänzung System- und Lastentests
 > * Gesamtarchitekturdiagramm Anpassen (Pfeile etc)
-> * Qualitätsmanagement: Eventuell UnitTests - Mockup in CI Pipeline einbauen  
+> * Qualitätsmanagement: Eventuell UnitTests - Mockup in CI Pipeline einbauen  , CI Pipeline: nach Build Tests integrieren
 * Daniel:
 > 
 * Mercia
