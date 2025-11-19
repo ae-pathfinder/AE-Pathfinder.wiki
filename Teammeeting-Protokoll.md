@@ -152,7 +152,9 @@ ToDo
 * Tai:
 > * Doku-Anpassung -> Test: Ergänzung System- und Lastentests
 > * Gesamtarchitekturdiagramm Anpassen (Pfeile etc)
-> * Qualitätsmanagement: Eventuell UnitTests - Mockup in CI Pipeline einbauen  , CI Pipeline: nach Build Tests integrieren, 1 BAckend + 1 Frontend Komponente für Tests
+> * Qualitätsmanagement: Eventuell UnitTests - Mockup in CI Pipeline einbauen  , CI Pipeline: nach Build Tests integrieren, 1 BAckend + 1 Frontend 
+Komponente für Tests
+> * Pipeline Erweitern ? Backend Build pathfinder-backend/src/main/resources/data.sql
 * Daniel:
 > 
 * Mercia
