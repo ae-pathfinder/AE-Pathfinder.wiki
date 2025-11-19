@@ -126,6 +126,8 @@ Dauer 2h
 
 Aktuelles
 * Tai:
+> * Aufbau einfacher CI/CD Pipeline
+> * Doku bzgl. Testing und Hosting / Deployment geschrieben
 > 
 * Daniel:
 > 
