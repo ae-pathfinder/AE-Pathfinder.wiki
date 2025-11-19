@@ -157,6 +157,7 @@ ToDo
 * Angela:
 >
 * Svetlana:
->
+> sehr grob Soll Diagramm, Einleitung
+
 
 Nächstes Meeting 
