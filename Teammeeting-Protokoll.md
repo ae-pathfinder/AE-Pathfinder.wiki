@@ -158,14 +158,16 @@ Komponente für Tests
 > Testdaten Bug
 > DokumentAnhang 
 * Mercia
->  Testdaten erstmal piano weil System noch nicht steht
+> Testdaten erstmal piano weil System noch nicht steht
+> Doku-Anpassung
 * Huong
 > Login Anbindung und Anpassungen bzgl ID
 > Dokumente
+> Doku-Anpassung
 * Angela:
->
+> Doku-Anpassung
 * Svetlana:
-> sehr grob Soll Diagramm, Einleitung
+> Sehr grob Soll Diagramm, Einleitung
 > Soll Diagramm anpassen nach [Huongs Korrektur](https://bcwgruppe-my.sharepoint.com/:u:/r/personal/713721_fom-net_de/Documents/IT%20Projekt/AE_Pathfinder_2025/Abbildungen/PAF_EPK_SOLL/Korrektur/HVKorrektur_PAF_EPK_Bewerbungsprozess_v.2.0.drawio?csf=1&web=1&e=6z0Dle)?csf=1&web=1&e=6z0Dle)
 
 
