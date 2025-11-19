@@ -143,9 +143,10 @@ Aktuelles
 > * Anmeldung Prüfung
 
 * Angela:
->
+> Ist Zustand angepasst
+> Doku
 * Svetlana:
->
+> Soll Zustand Grob
 
 ToDo
 * Tai:
