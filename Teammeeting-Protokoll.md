@@ -131,12 +131,13 @@ Aktuelles
 > 
 * Mercia
 > 
-* Huong
-> Korrektur Soll Diagramm 
-> Frontend und Backendkommunikation
-- Bewerbung zurückziehen
-- Matching Score -> auf 50 angepasst das zu wenig Testdaten 
-> Anmeldung Prüfung
+* Huong 
+Korrektur Soll Diagramm 
+Frontend und Backendkommunikation
+Bewerbung zurückziehen
+Matching Score -> auf 50 angepasst das zu wenig Testdaten 
+Anmeldung Prüfung
+
 * Angela:
 >
 * Svetlana:
