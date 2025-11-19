@@ -150,7 +150,9 @@ Aktuelles
 
 ToDo
 * Tai:
-> 
+> * Doku-Anpassung -> Test: Ergänzung System- und Lastentests
+> * Gesamtarchitekturdiagramm Anpassen (Pfeile etc)
+> * Qualitätsmanagement: Eventuell UnitTests - Mockup in CI Pipeline einbauen  
 * Daniel:
 > 
 * Mercia
