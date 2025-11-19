@@ -177,19 +177,19 @@ Nächstes Meeting 28.11.
 # 28.11.2025
 
 Thema:
-Angela
-Mercia
-Svetlana
-Daniel
-Tai
-Huong
+* Angela
+* Mercia
+* Svetlana
+* Daniel
+* Tai
+* Huong
 
 ToDos:
-Angela
-Mercia
-Svetlana
-Daniel
-Tai
-Huong
+* Angela
+* Mercia
+* Svetlana
+* Daniel
+* Tai
+* Huong
 
 Nächstes Meeting
