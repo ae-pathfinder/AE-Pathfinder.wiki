@@ -133,8 +133,8 @@ Aktuelles
 > 
 * Mercia
 > *  IntelliJ Community ist installiert, Remote Repo ausgecheckt => pathfinder-backend-src> data.sql
-  * Testdaten wurden erstellt => aber neue Anforderungen dazu aufgetreten. Testdaten werden nochmal angepasst. Klärung mit Daniel. 
-  * MAtching 3.0 Diagramm liegt auf dem Shared Memory
+> * Testdaten wurden erstellt => aber neue Anforderungen dazu aufgetreten. Testdaten werden nochmal angepasst. Klärung mit Daniel. 
+> * MAtching 3.0 Diagramm liegt auf dem Shared Memory
 
 * Huong 
 > * Korrektur Soll Diagramm 
