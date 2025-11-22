@@ -182,7 +182,7 @@ Thema:
 * Svetlana
 * Daniel
 * Tai
-* Huong: Login Angebunge, , Matching Scipt, Interessen und Abteilungen , DokumenteAnhang
+* Huong: Login Logik wurd angepasst, Matching , Interessen und Abteilungen , DokumenteAnhang
 
 ToDos:
 * Angela
