@@ -182,7 +182,10 @@ Thema:
 * Svetlana
 * Daniel
 * Tai
-* Huong: Login Logik wurd angepasst, Matching , Interessen und Abteilungen , DokumenteAnhang
+* Huong: 
+> * Anpassungen: Login Logik, Matching , Interessen und Abteilungen , DokumenteAnhang,   
+> * Aktuelle Version in  Testsytem ausgespielt
+> * [Sequenzdiagramme](https://bcwgruppe-my.sharepoint.com/my?id=%2Fpersonal%2F713721%5Ffom%2Dnet%5Fde%2FDocuments%2FIT%20Projekt%2FAE%5FPathfinder%5F2025%2FAbbildungen%2FSequenz%20Diagramme%20Frontend%20Backend&viewid=73a5ca60%2D9422%2D4bde%2D9e98%2Dcf20458daf94) erstellt: Verdeutlichung Frontend und Backend aufrufe -> ToDo: Drüber schauen und Anpassunge
 
 ToDos:
 * Angela
