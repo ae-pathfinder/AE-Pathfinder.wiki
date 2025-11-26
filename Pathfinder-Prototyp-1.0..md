@@ -33,4 +33,4 @@ Fachbereich
 * Bewerbungeneinsehen "Screening" 
 
 Nicht Ziel: 
-KI Komponente -> Eventuell später
+KI Komponente -> Eventuell später, Schnittstelle zu Ikigai 
