@@ -187,6 +187,8 @@ Thema:
 > - Wunschabteilung und Interesse werden aus dem Backend geladen
 > - neue Felder in Nachwuchskraft Programmieren (Boolean), Programmiersprachen (String)
 * Tai
+> - Bugfix 
+> - 
 * Huong
 > * Anpassungen: Login Logik, Matching , Interessen und Abteilungen , DokumenteAnhang,   
 > * Aktuelle Version in  Testsytem ausgespielt, Probeuser max.mustermann@muenchen.de und pw: pass123
