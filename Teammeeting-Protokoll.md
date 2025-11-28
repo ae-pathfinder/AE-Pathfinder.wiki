@@ -181,7 +181,7 @@ Thema:
 * Mercia
 * Svetlana
 * Daniel
-* - neue Beziehung zwischen Abteilung und Servicebereichsleiter
+> - neue Beziehung zwischen Abteilung und Servicebereichsleiter
 > - DTO Umstellung
 > - Datei Upload, Delete implementiert
 > - Wunschabteilung und Interesse werden aus dem Backend geladen
