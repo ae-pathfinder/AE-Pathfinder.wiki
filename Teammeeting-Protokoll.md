@@ -181,6 +181,11 @@ Thema:
 * Mercia
 * Svetlana
 * Daniel
+* - neue Beziehung zwischen Abteilung und Servicebereichsleiter
+> - DTO Umstellung
+> - Datei Upload, Delete implementiert
+> - Wunschabteilung und Interesse werden aus dem Backend geladen
+> - neue Felder in Nachwuchskraft Programmieren (Boolean), Programmiersprachen (String)
 * Tai
 * Huong
 > * Anpassungen: Login Logik, Matching , Interessen und Abteilungen , DokumenteAnhang,   
