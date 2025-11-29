@@ -196,11 +196,12 @@ Thema:
 > * [PAF Excel](https://bcwgruppe-my.sharepoint.com/:x:/r/personal/713721_fom-net_de/Documents/IT%20Projekt/AE_Pathfinder_2025/[AE_Pathfinder.xlsx](https://bcwgruppe-my.sharepoint.com/:x:/r/personal/713721_fom-net_de/Documents/IT%20Projekt/AE_Pathfinder_2025/AE_Pathfinder.xlsx?d=wf10eaae8baff40f18ec5da3dc57c7423&csf=1&web=1&e=PLacui)?d=wf10eaae8baff40f18ec5da3dc57c7423&csf=1&web=1&e=PLacui) Ergänzung von Funktionstest,Usability Test, Systemtest, Anforderung
 
 ToDos:
-* Angela
-* Mercia
-* Svetlana
-* Daniel
-* Tai
-* Huong
+* All: Doku und PP
+* Angela: Funktionstest und Usability
+* Mercia: Funktionstest und Usability
+* Svetlana: Funktionstest und Usability
+* Daniel: Sequnzdiagramme Check
+* Tai: Build In Tests in Pipeline einbauen
+* Huong: Bugfix Merken
 
-Nächstes Meeting
+Nächstes Meeting: 12.12
