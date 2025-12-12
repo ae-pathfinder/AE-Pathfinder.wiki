@@ -205,3 +205,17 @@ ToDos:
 * Huong: Bugfix Merken
 
 Nächstes Meeting: 12.12
+***
+# 12.12.2025
+
+Mercia
+Angela
+Svetlana
+Tai
+Daniel
+Huong
+
+ToDo: 
+* Doku
+* Business Canvas 
+* Beschäftigung Notieren
