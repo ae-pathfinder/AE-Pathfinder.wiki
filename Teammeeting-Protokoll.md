@@ -206,16 +206,22 @@ ToDos:
 
 Nächstes Meeting: 12.12
 ***
-# 12.12.2025
+# 11.12.2025 
+Tai => Tests in Pipeline einbauen
+Daniel => Build in Backend Tests
+Huong => Build in Frontend Tests, Bugfix Login on going
 
-Mercia
-Angela
-Svetlana
-Tai
-Daniel
-Huong
+ToDo: 
+* Doku
 
+Dauer: 5 Stunden
+
+***
+# 12.12.2025 
 ToDo: 
 * Doku
 * Business Canvas 
 * Beschäftigung Notieren
+* Präsentation
+
+Dauer: 5 Stunden
